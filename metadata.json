@@ -1,0 +1,6 @@
+{
+  "name": "EduManager - Sistema de Cadastro de Alunos",
+  "description": "Sistema completo para gestão de alunos com integração Supabase, relatórios dinâmicos e exportação de dados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
